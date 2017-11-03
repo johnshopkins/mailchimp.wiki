@@ -4,4 +4,6 @@
     * For local
         1. `cd ~/www/vagrant-boxes/`
         1. `vagrant ssh jhu`
-1. run `/var/www/sites/hub/current/email/facultystaff.php`
+1. Generate the email
+    * For production `/var/www/sites/hub/current/email/facultystaff.php`
+    * For local `/var/www/html/hub/current/email/facultystaff.php`
